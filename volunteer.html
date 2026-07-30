@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoWave Initiative | Volunteer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+
+<header>
+    <div class="logo-section">
+        <a href="index.html" class="logo-wrapper">
+            
+            <svg class="site-logo-svg" viewBox="0 0 100 100" width="45" height="45" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#52b788" />
+                        <stop offset="100%" stop-color="#1b4332" />
+                    </linearGradient>
+                    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0077b6" />
+                        <stop offset="100%" stop-color="#00b4d8" />
+                    </linearGradient>
+                    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f4a261" />
+                        <stop offset="100%" stop-color="#e76f51" />
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="#f4f6f0" stroke="url(#leafGrad)" stroke-width="2.5" />
+                <circle cx="64" cy="36" r="11" fill="url(#sunGrad)" />
+                <path d="M 32,68 C 22,40 46,22 70,26 C 65,54 46,74 32,68 Z" fill="url(#leafGrad)" />
+                <path d="M 22,62 C 36,50 50,74 74,58 C 80,54 84,59 79,67 C 60,81 36,68 22,62 Z" fill="url(#waveGrad)" opacity="0.95" />
+            </svg>
+        </a>
+        <div class="logo-text">
+            <h1>EcoWave Initiative</h1>
+            <p class="student-info">Student: Enoch Inkoom | Index: BE/ITS/25/720</p>
+        </div>
+    </div>
+
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle Navigation">
+    <label for="nav-toggle" class="nav-toggle-label">☰ Menu</label>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects/Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="page-header">
+            <h2>Become a Volunteer</h2>
+            <p>Your time and energy can make a world of difference. Join our growing community of ocean defenders.</p>
+        </section>
+
+        <section class="split-section">
+            
+            <div class="split-content">
+                <h3 style="color: var(--secondary-blue); margin-bottom: 1rem;">Volunteer Opportunities</h3>
+                <p style="margin-bottom: 1.5rem;">We are always looking for passionate individuals to help us drive change. Whether you want to get your hands dirty on the beach or help us spread awareness online, there is a place for you here.</p>
+                
+                <ul style="list-style-position: inside; line-height: 2;">
+                    <li><strong>Beach Cleanup Coordinator:</strong> Lead local community teams in weekend coastal cleanup drives.</li>
+                    <li><strong>Community Educator:</strong> Visit schools to teach children about recycling and ocean conservation.</li>
+                    <li><strong>Water Quality Tester:</strong> Assist our scientists in collecting and testing water samples.</li>
+                    <li><strong>Social Media Advocate:</strong> Help us raise climate change awareness through digital campaigns.</li>
+                </ul>
+            </div>
+
+            <div class="form-container">
+                <h3 style="margin-bottom: 1.5rem;">Registration Form</h3>
+                
+                <form action="#" method="POST">
+                    
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="johndoe@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="+233 XX XXX XXXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <div class="radio-group">
+                            <input type="radio" id="male" name="gender" value="Male" required>
+                            <label for="male">Male</label>
+                            
+                            <input type="radio" id="female" name="gender" value="Female">
+                            <label for="female">Female</label>
+                            
+                            <input type="radio" id="other" name="gender" value="Other">
+                            <label for="other">Other</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" min="16" max="99" required placeholder="e.g. 21">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skills">Special Skills or Qualifications</label>
+                        <textarea id="skills" name="skills" rows="3" placeholder="Tell us what skills you can bring to the team..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="availability">Availability</label>
+                        <select id="availability" name="availability" required>
+                            <option value="">-- Select Availability --</option>
+                            <option value="weekdays">Weekdays</option>
+                            <option value="weekends">Weekends</option>
+                            <option value="evenings">Evenings Only</option>
+                            <option value="flexible">Flexible</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn">Submit Application</button>
+                </form>
+            </div>
+            
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2026 EcoWave Initiative. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

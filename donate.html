@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoWave Initiative | Donate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<header>
+    <div class="logo-section">
+        <a href="index.html" class="logo-wrapper">
+    
+            <svg class="site-logo-svg" viewBox="0 0 100 100" width="45" height="45" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#52b788" />
+                        <stop offset="100%" stop-color="#1b4332" />
+                    </linearGradient>
+                    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#0077b6" />
+                        <stop offset="100%" stop-color="#00b4d8" />
+                    </linearGradient>
+                    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f4a261" />
+                        <stop offset="100%" stop-color="#e76f51" />
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="#f4f6f0" stroke="url(#leafGrad)" stroke-width="2.5" />
+                <circle cx="64" cy="36" r="11" fill="url(#sunGrad)" />
+                <path d="M 32,68 C 22,40 46,22 70,26 C 65,54 46,74 32,68 Z" fill="url(#leafGrad)" />
+                <path d="M 22,62 C 36,50 50,74 74,58 C 80,54 84,59 79,67 C 60,81 36,68 22,62 Z" fill="url(#waveGrad)" opacity="0.95" />
+            </svg>
+        </a>
+        <div class="logo-text">
+            <h1>EcoWave Initiative</h1>
+            <p class="student-info">Student: Enoch Inkoom | Index: BE/ITS/25/720</p>
+        </div>
+    </div>
+
+    
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle Navigation">
+    <label for="nav-toggle" class="nav-toggle-label">☰ Menu</label>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects/Programs</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="page-header">
+            <h2>Support Our Mission</h2>
+            <p>Your contribution directly funds our conservation projects and community outreach.</p>
+        </section>
+
+        <section class="split-section">
+            
+            <div class="split-content">
+                <h3 style="color: var(--secondary-blue); margin-bottom: 1rem;">Why Your Donation Matters</h3>
+                <p style="margin-bottom: 1rem;">Every cedi you donate to EcoWave Initiative goes directly into our field projects. Without the generous support of our donors, our vital work protecting marine life and providing clean water would simply not be possible.</p>
+                
+                <h4 style="margin: 1.5rem 0 0.5rem 0;">The Impact of Your Gift:</h4>
+                <ul style="list-style-type: square; margin-left: 20px; line-height: 1.8;">
+                    <li><strong>GH₵ 50</strong> plants 5 mangrove trees to stop coastal erosion.</li>
+                    <li><strong>GH₵ 200</strong> provides a family with a home water filtration kit.</li>
+                    <li><strong>GH₵ 500</strong> funds a full beach cleanup operation for one weekend.</li>
+                    <li><strong>GH₵ 1,000+</strong> helps build a sustainable solar power grid for a rural school.</li>
+                </ul>
+            </div>
+
+            
+            <div class="form-container">
+                <h3 style="margin-bottom: 1.5rem;">Secure Donation Form</h3>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="donorName">Full Name (Optional)</label>
+                        <input type="text" id="donorName" name="donorName" placeholder="Leave blank to donate anonymously">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="donorEmail">Email Address</label>
+                        <input type="email" id="donorEmail" name="donorEmail" required placeholder="For your receipt">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Donation Amount (GH₵)</label>
+                        <input type="number" id="amount" name="amount" min="1" required placeholder="Enter amount">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Donation Frequency</label>
+                        <div class="radio-group">
+                            <input type="radio" id="oneTime" name="frequency" value="One-Time" checked>
+                            <label for="oneTime">One-Time</label>
+                            
+                            <input type="radio" id="monthly" name="frequency" value="Monthly">
+                            <label for="monthly">Monthly</label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn submit-btn" style="background-color: var(--secondary-blue);">Donate Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EcoWave Initiative. All rights reserved.</p>
+        
+    </footer>
+
+</body>
+</html>
